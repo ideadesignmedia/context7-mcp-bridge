@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"context7": {
+			"url": "http://localhost:9999/mcp",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
